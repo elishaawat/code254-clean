@@ -1,0 +1,34 @@
+ul.smoothscroll {
+    position: fixed;
+    bottom: 25px;
+    right: 30px;
+    list-style: none;
+    z-index: 99;
+    cursor: pointer;
+}
+
+ul.smoothscroll li {
+    width: 40px;
+    height: 40px;
+    background-color: #10118b; /* your main color */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    box-shadow: 0px 4px 7px rgba(178, 190, 205, 0.29);
+    color: #fff;
+    font-size: 18px;
+    transition: transform 0.2s;
+}
+
+ul.smoothscroll li:hover {
+    transform: translateY(-4px);
+}
+
+@media(max-width:767px) {
+    ul.smoothscroll li {
+        width: 30px;
+        height: 30px;
+        font-size: 14px;
+    }
+}

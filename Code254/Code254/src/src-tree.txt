@@ -1,0 +1,593 @@
+Folder PATH listing
+Volume serial number is AA5D-35C9
+C:.
+|   firebaseConfig.js
+|   index.css
+|   index.js
+|   src-tree.txt
+|   
++---api
+|       blogs.js
+|       project.js
+|       service.js
+|       team.js
+|       
++---components
+|   +---about
+|   |       about.js
+|   |       removed codesss.js
+|   |       
+|   +---BlogDetails
+|   |       BlogDetails.js
+|   |       
+|   +---BlogList
+|   |       index.js
+|   |       
+|   +---BlogSection
+|   |       BlogSection.js
+|   |       
+|   +---BlogSidebar
+|   |       index.js
+|   |       
+|   +---business-consulting-components
+|   |   +---BusinessBlogSection
+|   |   +---BusinessContact
+|   |   |       BusinessContact.js
+|   |   |       
+|   |   +---BusinessFooter
+|   |   |       BusinessFooter.js
+|   |   |       
+|   |   +---BusinessTestimonial
+|   |   |       BusinessTestimonial.js
+|   |   |       
+|   |   +---ConsultingService
+|   |   |       ConsultingService.js
+|   |   |       
+|   |   +---EmpoweringSuccess
+|   |   |       EmpoweringSuccess.js
+|   |   |       
+|   |   \---PartnerSection
+|   |           PartnerSection.js
+|   |           
+|   +---CallBackModal
+|   |       CallBackModal.js
+|   |       
+|   +---ContactFrom
+|   |       ContactForm.js
+|   |       
+|   +---ContactSection
+|   |       index.js
+|   |       
+|   +---CtaSection
+|   |       CtaSection.js
+|   |       
+|   +---dashboard
+|   |       Dashboard.js
+|   |       Dashboard.scss
+|   |       dashboardnotes.txt
+|   |       dashboardwith photos and levels.txt
+|   |       DASHWITH CUTANGLES.TXT
+|   |       
+|   +---FaqSection
+|   |       FaqSection.js
+|   |       
+|   +---FeaturesSection
+|   |       FeaturesSection.js
+|   |       
+|   +---footer
+|   |       Footer.js
+|   |       
+|   +---FunFact
+|   |       FunFact.js
+|   |       
+|   +---header
+|   |       Header.js
+|   |       Header_plus.scss
+|   |       
+|   +---hero
+|   |       hero.js
+|   |       
+|   +---hero2
+|   |       ._hero2.js
+|   |       
+|   +---login
+|   |       Login.js
+|   |       
+|   +---MobileMenu
+|   |       MobileMenu.js
+|   |       
+|   +---ModalVideo
+|   |       index.js
+|   |       
+|   +---pagetitle
+|   |       PageTitle.js
+|   |       
+|   +---PartnerSection
+|   |       index.js
+|   |       
+|   +---PolicySection
+|   |       PolicySection.js
+|   |       
+|   +---ProjectSection
+|   |       ProjectSection.js
+|   |       
+|   +---scrollbar
+|   |       scrollbar.js
+|   |       style.css
+|   |       
+|   +---ServiceSection
+|   |       ServiceSection.js
+|   |       
+|   +---software-company-components
+|   |   +---about
+|   |   |       about.js
+|   |   |       
+|   |   +---BlogSection
+|   |   |       BlogSection.js
+|   |   |       
+|   |   +---ContactFrom
+|   |   |       ContactForm.js
+|   |   |       
+|   |   +---ContactSection
+|   |   |       index.js
+|   |   |       
+|   |   +---FaqSection
+|   |   |       FaqSection.js
+|   |   |       
+|   |   +---FeaturePartners
+|   |   |       index.js
+|   |   |       
+|   |   +---Footer
+|   |   |       Footer.js
+|   |   |       
+|   |   +---ProcessTechnology
+|   |   |       ProcessTechnology.js
+|   |   |       
+|   |   +---ServiceSection
+|   |   |       ServiceSection.js
+|   |   |       
+|   |   +---TechnologySection
+|   |   |       TechnologySection.js
+|   |   |       
+|   |   \---Testimonial
+|   |           Testimonial.js
+|   |           
+|   +---TeamSection
+|   |       TeamSection.js
+|   |       
+|   \---Testimonial
+|           Testimonial.js
+|           
++---Courses
+|       IntroductionToComputers.js
+|       
++---css
+|       animate.css
+|       custom-animation.css
+|       flaticon.css
+|       fontawesome.css
+|       themify-icons.css
+|       
++---fonts
+|       Axiforma-Bold.ttf
+|       Axiforma-Medium.ttf
+|       Axiforma-Regular.ttf
+|       Axiforma-SemiBold.ttf
+|       fa-brands-400.ttf
+|       fa-light-300.ttf
+|       fa-regular-400.ttf
+|       fa-solid-900.ttf
+|       license.txt
+|       slick.eot
+|       slick.svg
+|       slick.ttf
+|       slick.woff
+|       themify.eot
+|       themify.svg
+|       themify.ttf
+|       themify.woff
+|       
++---images
+|   |   .DS_Store
+|   |   
+|   +---about
+|   |       about_image_1.png
+|   |       about_image_1.webp
+|   |       about_image_10.webp
+|   |       about_image_11.webp
+|   |       about_image_2.webp
+|   |       about_image_3.png
+|   |       about_image_4.png
+|   |       about_image_4.webp
+|   |       about_image_5.png
+|   |       about_image_6.webp
+|   |       about_image_7.webp
+|   |       about_image_8.webp
+|   |       about_image_9.png
+|   |       about_image_9.webp
+|   |       
+|   +---avatar
+|   |   |   .DS_Store
+|   |   |   avatar_1.png
+|   |   |   avatar_1.webp
+|   |   |   avatar_10.webp
+|   |   |   avatar_11.webp
+|   |   |   avatar_2.png
+|   |   |   avatar_3.png
+|   |   |   avatar_4.svg
+|   |   |   avatar_4.webp
+|   |   |   avatar_5.png
+|   |   |   avatar_5.svg
+|   |   |   avatar_5.webp
+|   |   |   avatar_6.svg
+|   |   |   avatar_6.webp
+|   |   |   avatar_7.png
+|   |   |   avatar_7.svg
+|   |   |   avatar_7.webp
+|   |   |   avatar_8.png
+|   |   |   avatar_8.webp
+|   |   |   avatar_9.webp
+|   |   |   CCode254 WebsiteCode254Code254srcimagesavatar.zip
+|   |   |   Untitled design(1).png
+|   |   |   
+|   |   \---CCode254 WebsiteCode254Code254srcimagesavatar
+|   +---backgrounds
+|   |       bg_image_1.png
+|   |       bg_image_1.webp
+|   |       bg_image_2.webp
+|   |       bg_image_3.webp
+|   |       bg_image_4.webp
+|   |       bg_image_5.webp
+|   |       
+|   +---blog
+|   |       blog_post_image_1.webp
+|   |       blog_post_image_10.webp
+|   |       blog_post_image_11.webp
+|   |       blog_post_image_12.webp
+|   |       blog_post_image_13.webp
+|   |       blog_post_image_14.webp
+|   |       blog_post_image_15.webp
+|   |       blog_post_image_16.webp
+|   |       blog_post_image_2.webp
+|   |       blog_post_image_3.webp
+|   |       blog_post_image_4.webp
+|   |       blog_post_image_5.webp
+|   |       blog_post_image_6.webp
+|   |       blog_post_image_7.webp
+|   |       blog_post_image_8.webp
+|   |       blog_post_image_9.webp
+|   |       
+|   +---case
+|   |       case_image_1.webp
+|   |       case_image_2.webp
+|   |       case_image_3.webp
+|   |       case_image_4.webp
+|   |       icon_angular.svg
+|   |       icon_elephent.svg
+|   |       icon_netcore.svg
+|   |       icon_python.svg
+|   |       vuejs.svg
+|   |       
+|   +---clients
+|   |       client_logo_1.png
+|   |       client_logo_10.png
+|   |       client_logo_2.png
+|   |       client_logo_3.png
+|   |       client_logo_4.png
+|   |       client_logo_5.png
+|   |       client_logo_6.png
+|   |       client_logo_7.png
+|   |       client_logo_8.png
+|   |       client_logo_9.png
+|   |       
+|   +---flag
+|   |       tinified.zip
+|   |       ukraine_flag.webp
+|   |       
+|   +---hero
+|   |       bg-image.png
+|   |       bg-image2.png
+|   |       bg-image3.png
+|   |       bg-image4.png
+|   |       business_consulting_hero_image_1.webp
+|   |       business_consulting_hero_image_2.webp
+|   |       business_consulting_hero_section_bg.jpg
+|   |       circle_engine_1.webp
+|   |       circle_engine_2.webp
+|   |       circle_engine_3.png
+|   |       circle_engine_3.webp
+|   |       circle_engine_4.png
+|   |       circle_engine_4.webp
+|   |       favourite_icon_2......svg
+|   |       it_solution_hero_image_1.png
+|   |       it_solution_hero_image_2.png
+|   |       logo_google.svg
+|   |       shape_image_1.webp
+|   |       shape_image_2.webp
+|   |       shape_image_3.webp
+|   |       shape_image_4.webp
+|   |       
+|   +---icons
+|   |       best_offer.svg.svg
+|   |       icon_analisis_2.svg
+|   |       icon_analysis.svg
+|   |       icon_bookmark.svg
+|   |       icon_box.svg
+|   |       icon_bug.svg
+|   |       icon_building.svg
+|   |       icon_bulb.svg
+|   |       icon_bulb_2.svg
+|   |       icon_c.svg
+|   |       icon_calendar.svg
+|   |       icon_calendar_2.svg
+|   |       icon_calling.svg
+|   |       icon_calling_2.svg
+|   |       icon_chart.svg
+|   |       icon_chart_2.svg
+|   |       icon_chat.svg
+|   |       icon_check.svg
+|   |       icon_check_2.svg
+|   |       icon_check_3.svg
+|   |       icon_clock.svg
+|   |       icon_code.svg
+|   |       icon_c_plus.svg
+|   |       icon_dart_board.svg
+|   |       icon_dart_board_2.svg
+|   |       icon_doc.svg
+|   |       icon_dollar.svg
+|   |       icon_dollar_2.svg
+|   |       icon_eye.svg
+|   |       icon_facebook.svg
+|   |       icon_g2.svg
+|   |       icon_g318.svg
+|   |       icon_global.svg
+|   |       icon_hand_shake.svg
+|   |       icon_head.svg
+|   |       icon_headphone.svg
+|   |       icon_headphone_2.svg
+|   |       icon_instagram.svg
+|   |       icon_java.svg
+|   |       icon_javascript.svg
+|   |       icon_laravel.svg
+|   |       icon_layer.svg
+|   |       icon_leaf.svg
+|   |       icon_like.svg
+|   |       icon_link.svg
+|   |       icon_linkedin.svg
+|   |       icon_mail.svg
+|   |       icon_mail_2.svg
+|   |       icon_mail_3.svg
+|   |       icon_map_mark.svg
+|   |       icon_map_mark_2.svg
+|   |       icon_meeting.svg
+|   |       icon_microscope.svg
+|   |       icon_monitor.svg
+|   |       icon_monitor_2.svg
+|   |       icon_pen.svg
+|   |       icon_phone.svg
+|   |       icon_php.svg
+|   |       icon_process.svg
+|   |       icon_programming.svg
+|   |       icon_programming_tree.svg
+|   |       icon_python.svg
+|   |       icon_quote.svg
+|   |       icon_quote_2.svg
+|   |       icon_react_js.svg
+|   |       icon_receipt_add.svg
+|   |       icon_ruby.svg
+|   |       icon_search.svg
+|   |       icon_speed_miter.svg
+|   |       icon_stars_trustpilot.svg
+|   |       icon_swift.svg
+|   |       icon_tag.svg
+|   |       icon_tag_2.svg
+|   |       icon_target.svg
+|   |       icon_twitter_x.svg
+|   |       icon_typescript.svg
+|   |       icon_user.svg
+|   |       icon_users.svg
+|   |       icon_user_2.svg
+|   |       icon_user_3.svg
+|   |       icon_user_check.svg
+|   |       icon_user_rating.svg
+|   |       icon_wallet.svg
+|   |       icon_wifi.svg
+|   |       
+|   +---portfolio
+|   |       portfolio_details_image_1.webp
+|   |       portfolio_item_image_1.webp
+|   |       portfolio_item_image_10.webp
+|   |       portfolio_item_image_11.webp
+|   |       portfolio_item_image_2.webp
+|   |       portfolio_item_image_3.webp
+|   |       portfolio_item_image_4.webp
+|   |       portfolio_item_image_5.webp
+|   |       portfolio_item_image_6.webp
+|   |       portfolio_item_image_7.webp
+|   |       portfolio_item_image_8.webp
+|   |       portfolio_item_image_9.webp
+|   |       
+|   +---services
+|   |       service_details_image_1.webp
+|   |       service_details_image_2.webp
+|   |       service_details_image_3.webp
+|   |       service_details_image_4.webp
+|   |       service_details_image_5.webp
+|   |       service_image_1.png
+|   |       service_image_2.png
+|   |       service_image_3.png
+|   |       service_image_3.webp
+|   |       service_image_4.png
+|   |       service_image_4.webp
+|   |       service_image_5.png
+|   |       service_image_5.webp
+|   |       service_image_6.webp
+|   |       service_image_7.webp
+|   |       service_image_8.png
+|   |       service_image_8.webp
+|   |       shape_line_5.png
+|   |       shape_line_6.png
+|   |       
+|   +---shapes
+|   |       bg_pattern_1.png
+|   |       bg_pattern_2.svg
+|   |       bg_pattern_3.svg
+|   |       bg_pattern_4.svg
+|   |       it_solution_hero_bg_1.svg
+|   |       shape_angle_1.webp
+|   |       shape_angle_2.webp
+|   |       shape_angle_3.webp
+|   |       shape_angle_4.webp
+|   |       shape_arrow_left.svg
+|   |       shape_arrow_right.svg
+|   |       shape_bg_1.webp
+|   |       shape_line.webp
+|   |       shape_line_2.png
+|   |       shape_line_2.svg
+|   |       shape_line_3.png
+|   |       shape_line_3.svg
+|   |       shape_line_4.png
+|   |       shape_line_4.svg
+|   |       shape_line_5.png
+|   |       shape_line_5.svg
+|   |       shape_line_6.png
+|   |       shape_line_6.svg
+|   |       shape_line_7.png
+|   |       shape_line_7.svg
+|   |       shape_polygon.webp
+|   |       shape_space_1.svg
+|   |       shape_space_2.svg
+|   |       shape_space_3.svg
+|   |       shape_space_4.svg
+|   |       shape_space_5.svg
+|   |       shape_space_6.svg
+|   |       shape_title_under_line.svg
+|   |       
+|   +---site_logo
+|   |       favourite_icon.svg
+|   |       favourite_icon_2......svg
+|   |       favourite_icon_2.lnk
+|   |       site_logo.lnk
+|   |       site_logo_2...svg
+|   |       site_logo_2.svg
+|   |       site_logo_3..svg
+|   |       site_logo_3.svg
+|   |       White bg - blue logo - Copy.svg
+|   |       White bg - blue logo.svg
+|   |       
+|   \---team
+|           team_cartoon_image.webp
+|           team_map.webp
+|           team_member_image_1.png
+|           team_member_image_2.png
+|           team_member_image_3.png
+|           team_member_image_4.png
+|           team_member_image_5.png
+|           
++---main-component
+|   +---AboutUsPage
+|   |       AboutUsPage.js
+|   |       Policy.js
+|   |       WhyUs.js
+|   |       
+|   +---App
+|   |       App.js
+|   |       
+|   +---BlogDetails
+|   |       BlogDetails.js
+|   |       
+|   +---BlogPage
+|   |       BlogPage.js
+|   |       
+|   +---ContactPage
+|   |       ContactPage.js
+|   |       
+|   +---Courses
+|   |       courses.js
+|   |       
+|   +---HomePage
+|   |       HomePage.js
+|   |       
+|   +---PortfolioPage
+|   |       PortfolioPage.js
+|   |       
+|   +---PortfolioSinglePage
+|   |       PortfolioSinglePage.js
+|   |       
+|   +---PricingPage
+|   |       Policy.js
+|   |       PricingPage.js
+|   |       
+|   +---router
+|   |       index.js
+|   |       
+|   +---ServicePage
+|   |       ServicePage.js
+|   |       
+|   +---ServiceSinglePage
+|   |       Scratch_programing.js
+|   |       ServiceSinglePage.js
+|   |       
+|   +---TeamPage
+|   |       TeamPage.js
+|   |       
+|   \---TeamSinglePage
+|           TeamSinglePage.js
+|           
++---Pages
+|       ForgotPassword.js
+|       register.css
+|       Register.js
+|       
+\---sass
+    |   style.scss
+    |   _fonts.scss
+    |   _reset.scss
+    |   _responsive.scss
+    |   _variable.scss
+    |   
+    +---components
+    |       _blog.scss
+    |       _calltoaction.scss
+    |       _case.scss
+    |       _clientlogo.scss
+    |       _hero.scss
+    |       _policy.scss
+    |       _portfolio.scss
+    |       _review.scss
+    |       _service.scss
+    |       _team.scss
+    |       
+    +---elements
+    |       _accordion.scss
+    |       _animation.scss
+    |       _authorbox.scss
+    |       _backtotop.scss
+    |       _button.scss
+    |       _carousel.scss
+    |       _form.scss
+    |       _funfact.scss
+    |       _iconblock.scss
+    |       _iconbox.scss
+    |       _list.scss
+    |       _pagination.scss
+    |       _rating.scss
+    |       _social.scss
+    |       _space.scss
+    |       _tab.scss
+    |       _typography.scss
+    |       _video.scss
+    |       
+    +---template-parts
+    |       _footer.scss
+    |       _header.scss
+    |       _pagebanner.scss
+    |       _sidebar.scss
+    |       
+    \---templates
+            _about.scss
+            _contact.scss
+            _details.scss
+            _home.scss
+            _pricing.scss
+            

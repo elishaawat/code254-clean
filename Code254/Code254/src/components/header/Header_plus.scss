@@ -1,0 +1,41 @@
+.auth-btn {
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.auth-btn-outline {
+  border: 2px solid #ffffff;
+  color: #ffffff;
+}
+
+.auth-btn-outline:hover {
+  background: #ffffff;
+  color: #000;
+}
+
+.auth-btn-primary {
+  background: #ff6f61;
+  border: 2px solid #ff6f61;
+  color: #ffffff;
+}
+
+.auth-btn-primary:hover {
+  background: #e85b50;
+  border-color: #e85b50;
+}
+
+.mobile_menu {
+  background: #000;
+  padding: 20px;
+}
+
+.mobile_menu a {
+  color: #fff;
+  display: block;
+  padding: 10px 0;
+}
+
+

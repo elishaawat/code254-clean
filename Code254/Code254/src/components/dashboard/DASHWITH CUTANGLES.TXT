@@ -1,0 +1,235 @@
+import React, { useEffect, useState } from "react";
+import { useNavigate, Link } from "react-router-dom";
+import Services from "../../api/service";
+import Bg from "../../images/shapes/shape_title_under_line.svg";
+import shape1 from "../../images/shapes/shape_line_5.svg";
+import shape2 from "../../images/shapes/shape_line_6.svg";
+import shape3 from "../../images/shapes/shape_space_1.svg";
+import shape4 from "../../images/shapes/shape_angle_1.webp";
+import shape5 from "../../images/shapes/shape_angle_2.webp";
+
+const Dashboard = () => {
+  const navigate = useNavigate();
+  const [userName, setUserName] = useState("User");
+
+  useEffect(() => {
+    const loggedIn = localStorage.getItem("code254_logged_in");
+    const storedName = localStorage.getItem("code254_user_name");
+    if (!loggedIn) {
+      navigate("/login");
+    } else if (storedName) {
+      setUserName(storedName);
+    }
+  }, [navigate]);
+
+  const handleLogout = () => {
+    localStorage.removeItem("code254_logged_in");
+    localStorage.removeItem("code254_user_name");
+    localStorage.removeItem("code254_user_email");
+    navigate("/login");
+  };
+
+  const userInitials = userName
+    .split(" ")
+    .map((n) => n[0])
+    .join("")
+    .toUpperCase();
+
+  return (
+    <div
+      style={{
+        fontFamily: "Poppins, sans-serif",
+        minHeight: "100vh",
+        backgroundColor: "#f0f2ff",
+      }}
+    >
+      <header style={styles.header}>
+        <div style={styles.logo}>Code254</div>
+        <div style={styles.userSection}>
+          <div style={styles.avatar}>{userInitials}</div>
+          <button style={styles.logoutButton} onClick={handleLogout}>
+            Logout
+          </button>
+        </div>
+      </header>
+
+      <div style={styles.container}>
+        <h1 style={{ textAlign: "center", marginBottom: 20 }}>
+          Welcome to Your Learning Dashboard, <br />
+          <span style={styles.userName}>{userName}</span>
+        </h1>
+        <p style={styles.text}>
+          Here, you can track your courses, progress, and access learning
+          resources.
+        </p>
+        <div style={styles.buttons}>
+          <button
+            style={{ ...styles.button, backgroundColor: "#0c55db" }}
+            onClick={() => navigate("/")}
+          >
+            Go to Home
+          </button>
+        </div>
+        <div style={styles.cardsContainer}>
+          <div style={styles.card}>My Courses</div>
+          <div style={styles.card}>Progress Tracker</div>
+          <div style={styles.card}>Resources</div>
+        </div>
+      </div>
+
+      {/* SERVICE SECTION */}
+      <ServiceSection />
+    </div>
+  );
+};
+
+// SERVICE SECTION COMPONENT
+const ServiceSection = () => {
+  const ClickHandler = () => {
+    window.scrollTo(10, 0);
+  };
+
+  if (!Services || !Services.slice) return null;
+
+  return (
+    <section className="service_section pt-175 pb-80 bg-light section_decoration xb-hidden">
+      <div className="container">
+        <div className="heading_block text-center">
+          <div
+            className="heading_focus_text has_underline d-inline-flex"
+            style={{ backgroundImage: `url(${Bg})` }}
+          >
+            Our Services
+          </div>
+          <h2 className="heading_text mb-0">
+            How We Can <mark>Help</mark> You
+          </h2>
+        </div>
+
+        <div className="row">
+          {Services.slice(5, 11).map((service, srv) => (
+            <div className="col-lg-4" key={srv}>
+              <div className="service_block_2">
+                <div className="service_icon">
+                  <img src={service.sImg} alt="Techco - Service icon" />
+                </div>
+                <h3 className="service_title">
+                  <Link onClick={ClickHandler} to={`/service-single/${service.slug}`}>
+                    {service.title}
+                  </Link>
+                </h3>
+                <ul className="icon_list unordered_list_block">
+                  {service.features &&
+                    service.features.map((feature, featureitem) => (
+                      <li key={featureitem}>
+                        <span className="icon_list_icon">
+                          <i className="fa-regular fa-circle-dot"></i>
+                        </span>
+                        <span className="icon_list_text">{feature}</span>
+                      </li>
+                    ))}
+                </ul>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div className="decoration_item shape_image_1">
+        <img src={shape1} alt="Techco Shape" />
+      </div>
+      <div className="decoration_item shape_image_2">
+        <img src={shape2} alt="Techco Shape" />
+      </div>
+      <div className="decoration_item shape_image_3">
+        <img src={shape3} alt="Techco Shape" />
+      </div>
+      <div className="decoration_item shape_image_4">
+        <img src={shape4} alt="Techco Shape Angle" />
+      </div>
+      <div className="decoration_item shape_image_5">
+        <img src={shape5} alt="Techco Shape Angle" />
+      </div>
+    </section>
+  );
+};
+
+const styles = {
+  header: {
+    width: "100%",
+    backgroundColor: "#fff",
+    display: "flex",
+    justifyContent: "space-between",
+    alignItems: "center",
+    padding: "15px 40px",
+    boxShadow: "0 2px 8px rgba(0,0,0,0.1)",
+    position: "sticky",
+    top: 0,
+    zIndex: 1000,
+  },
+  logo: { fontWeight: 700, fontSize: "1.5rem", color: "#0c55db" },
+  userSection: { display: "flex", alignItems: "center", gap: "15px" },
+  avatar: {
+    width: "40px",
+    height: "40px",
+    borderRadius: "50%",
+    backgroundColor: "#434ce8",
+    color: "#fff",
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "center",
+    fontWeight: 700,
+    fontSize: "1rem",
+  },
+  logoutButton: {
+    padding: "8px 15px",
+    backgroundColor: "#111",
+    color: "#fff",
+    border: "none",
+    borderRadius: 6,
+    cursor: "pointer",
+    fontWeight: 600,
+    transition: "all 0.3s ease",
+  },
+  container: { maxWidth: 900, margin: "50px auto", textAlign: "center" },
+  userName: {
+    textDecoration: "underline",
+    color: "#0c55db",
+    fontSize: "2.2rem",
+    fontWeight: "700",
+    letterSpacing: "1px",
+    background: "linear-gradient(90deg, #0c55db, #434ce8)",
+    WebkitBackgroundClip: "text",
+    WebkitTextFillColor: "transparent",
+  },
+  text: { marginBottom: 30, fontSize: "1rem", color: "#555" },
+  buttons: { marginBottom: 40 },
+  button: {
+    padding: "10px 20px",
+    backgroundColor: "#111",
+    color: "#fff",
+    border: "none",
+    cursor: "pointer",
+    borderRadius: 6,
+    fontWeight: 600,
+    transition: "all 0.3s ease",
+  },
+  cardsContainer: {
+    display: "flex",
+    justifyContent: "center",
+    gap: 20,
+    flexWrap: "wrap",
+  },
+  card: {
+    flex: "1 1 250px",
+    padding: 20,
+    backgroundColor: "#fff",
+    borderRadius: 10,
+    boxShadow: "0 4px 12px rgba(0,0,0,0.1)",
+    fontWeight: 600,
+    color: "#333",
+    transition: "all 0.3s ease",
+  },
+};
+
+export default Dashboard;

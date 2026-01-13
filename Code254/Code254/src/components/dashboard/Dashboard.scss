@@ -1,0 +1,135 @@
+:root {
+  --c-text-primary: #282a32;
+  --c-text-secondary: #686b87;
+  --c-accent-primary: #434ce8;
+  --c-background-primary: #ffffff;
+  --c-background-secondary: #f0f2ff;
+  --c-background-tertiary: #ecf3fe;
+  --c-background-quaternary: #e9ecf4;
+}
+
+/* ===== BODY ===== */
+body {
+  font-family: "Be Vietnam Pro", sans-serif;
+  background-color: var(--c-background-secondary);
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 100px;
+}
+
+/* ===== DASHBOARD CONTAINER ===== */
+.dashboard-main {
+  width: 90%;
+  max-width: 900px;
+  margin: 2rem auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 2rem;
+}
+
+/* HEADINGS */
+.dashboard-main h1 {
+  color: var(--c-accent-primary);
+  font-weight: 600;
+  font-size: 1.8rem;
+}
+
+.dashboard-main p {
+  color: var(--c-text-primary);
+  margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.button {
+  padding: 10px 20px;
+  background-color: #111;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 2px 8px rgba(67, 76, 232, 0.2);
+}
+
+.button.go-home {
+  background-color: var(--c-accent-primary);
+  margin-left: 10px;
+}
+
+/* CARD GRID */
+.cards-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1 1 250px;
+  padding: 20px;
+  background-color: var(--c-background-primary);
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-weight: 600;
+  color: var(--c-text-primary);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.12);
+}
+
+/* ===== TOGGLE (optional) ===== */
+.toggle {
+  position: relative;
+  width: 44px;
+  height: 24px;
+}
+
+.toggle input {
+  display: none;
+}
+
+.toggle span {
+  position: absolute;
+  cursor: pointer;
+  background-color: var(--c-background-quaternary);
+  border-radius: 22px;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  transition: 0.3s;
+}
+
+.toggle span::before {
+  content: "";
+  position: absolute;
+  height: 20px;
+  width: 20px;
+  background-color: var(--c-background-primary);
+  border-radius: 50%;
+  top: 2px;
+  left: 2px;
+  transition: 0.3s;
+}
+
+.toggle input:checked + span {
+  background-color: var(--c-accent-primary);
+}
+
+.toggle input:checked + span::before {
+  transform: translateX(20px);
+}
+

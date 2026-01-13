@@ -1,0 +1,162 @@
+import React, { useEffect, useState } from "react";
+import { useNavigate } from "react-router-dom";
+const Dashboard = () => {
+  const navigate = useNavigate();
+  const [userName, setUserName] = useState("User");
+  useEffect(() => {
+    const loggedIn = localStorage.getItem("code254_logged_in");
+    const storedName = localStorage.getItem("code254_user_name");
+    if (!loggedIn) {
+      navigate("/login");
+    } else if (storedName) {
+      setUserName(storedName);
+    }
+  }, [navigate]);
+  const handleLogout = () => {
+    localStorage.removeItem("code254_logged_in");
+    localStorage.removeItem("code254_user_name");
+    localStorage.removeItem("code254_user_email");
+    navigate("/login");
+  };
+  const userInitials = userName
+    .split(" ")
+    .map((n) => n[0])
+    .join("")
+    .toUpperCase();
+  return (
+    <div
+      style={{
+        fontFamily: "Poppins, sans-serif",
+        minHeight: "100vh",
+        backgroundColor: "#f0f2ff",
+      }}
+    >
+      {" "}
+      {/* HEADER */}{" "}
+      <header style={styles.header}>
+        {" "}
+        <div style={styles.logo}>Code254</div>{" "}
+        <div style={styles.userSection}>
+          {" "}
+          <div style={styles.avatar}>{userInitials}</div>{" "}
+          <button style={styles.logoutButton} onClick={handleLogout}>
+            {" "}
+            Logout{" "}
+          </button>{" "}
+        </div>{" "}
+      </header>{" "}
+      {/* DASHBOARD CONTENT */}{" "}
+      <div style={styles.container}>
+        {" "}
+        <h1 style={{ textAlign: "center", marginBottom: 20 }}>
+          {" "}
+          Welcome to Your Learning Dashboard, <br />{" "}
+          <span style={styles.userName}>{userName}</span>{" "}
+        </h1>{" "}
+        <p style={styles.text}>
+          {" "}
+          Here, you can track your courses, progress, and access learning
+          resources.{" "}
+        </p>{" "}
+        <div style={styles.buttons}>
+          {" "}
+          <button
+            style={{ ...styles.button, backgroundColor: "#0c55db" }}
+            onClick={() => navigate("/")}
+          >
+            {" "}
+            Go to Home{" "}
+          </button>{" "}
+        </div>{" "}
+        <div style={styles.cardsContainer}>
+          {" "}
+          <div style={styles.card}>My Courses</div>{" "}
+          <div style={styles.card}>Progress Tracker</div>{" "}
+          <div style={styles.card}>Resources</div>{" "}
+        </div>{" "}
+      </div>{" "}
+    </div>
+  );
+};
+const styles = {
+  header: {
+    width: "100%",
+    backgroundColor: "#fff",
+    display: "flex",
+    justifyContent: "space-between",
+    alignItems: "center",
+    padding: "15px 40px",
+    boxShadow: "0 2px 8px rgba(0,0,0,0.1)",
+    position: "sticky",
+    top: 0,
+    zIndex: 1000,
+  },
+  logo: { fontWeight: 700, fontSize: "1.5rem", color: "#0c55db" },
+  userSection: { display: "flex", alignItems: "center", gap: "15px" },
+  avatar: {
+    width: "40px",
+    height: "40px",
+    borderRadius: "50%",
+    backgroundColor: "#434ce8",
+    color: "#fff",
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "center",
+    fontWeight: 700,
+    fontSize: "1rem",
+  },
+  logoutButton: {
+    padding: "8px 15px",
+    backgroundColor: "#111",
+    color: "#fff",
+    border: "none",
+    borderRadius: 6,
+    cursor: "pointer",
+    fontWeight: 600,
+    transition: "all 0.3s ease",
+  },
+  container: { maxWidth: 900, margin: "50px auto", textAlign: "center" },
+  userName: {
+    textDecoration: "underline",
+    color: "#0c55db",
+    fontSize: "2.2rem",
+    fontWeight: "700",
+    letterSpacing: "1px",
+    background: "linear-gradient(90deg, #0c55db, #434ce8)",
+    WebkitBackgroundClip: "text",
+    WebkitTextFillColor: "transparent",
+  },
+  text: { marginBottom: 30, fontSize: "1rem", color: "#555" },
+  buttons: { marginBottom: 40 },
+  button: {
+    padding: "10px 20px",
+    backgroundColor: "#111",
+    color: "#fff",
+    border: "none",
+    cursor: "pointer",
+    borderRadius: 6,
+    fontWeight: 600,
+    transition: "all 0.3s ease",
+  },
+  cardsContainer: {
+    display: "flex",
+    justifyContent: "center",
+    gap: 20,
+    flexWrap: "wrap",
+  },
+  card: {
+    flex: "1 1 250px",
+    padding: 20,
+    backgroundColor: "#fff",
+    borderRadius: 10,
+    boxShadow: "0 4px 12px rgba(0,0,0,0.1)",
+    fontWeight: 600,
+    color: "#333",
+    transition: "all 0.3s ease",
+  },
+  cardHover: {
+    transform: "translateY(-5px)",
+    boxShadow: "0 10px 20px rgba(0,0,0,0.15)",
+  },
+};
+export default Dashboard;

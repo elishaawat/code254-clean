@@ -1,0 +1,1551 @@
+Folder PATH listing
+Volume serial number is AA5D-35C9
+C:.
+|   folder_structure.txt
+|   
++---techco-react-package
+|   |   .DS_Store
+|   |   
+|   +---react-documantation
+|   |   |   components.html
+|   |   |   index.html
+|   |   |   installation.html
+|   |   |   resources.html
+|   |   |   structure.html
+|   |   |   
+|   |   \---assets
+|   |       +---css
+|   |       |       bootstrap.min.css
+|   |       |       font-awesome.min.css
+|   |       |       responsive.css
+|   |       |       styles.css
+|   |       |       
+|   |       +---fonts
+|   |       |       fontawesome-webfont.eot
+|   |       |       fontawesome-webfont.svg
+|   |       |       fontawesome-webfont.ttf
+|   |       |       fontawesome-webfont.woff
+|   |       |       fontawesome-webfont.woff2
+|   |       |       FontAwesome.otf
+|   |       |       HelveticaNeueLTStd-Bd.woff
+|   |       |       HelveticaNeueLTStd-Bd.woff2
+|   |       |       HelveticaNeueLTStd-BdCn.woff
+|   |       |       HelveticaNeueLTStd-BdCn.woff2
+|   |       |       HelveticaNeueLTStd-BdCnO.woff
+|   |       |       HelveticaNeueLTStd-BdCnO.woff2
+|   |       |       HelveticaNeueLTStd-BdEx.woff
+|   |       |       HelveticaNeueLTStd-BdEx.woff2
+|   |       |       HelveticaNeueLTStd-BdExO.woff
+|   |       |       HelveticaNeueLTStd-BdExO.woff2
+|   |       |       HelveticaNeueLTStd-BdIt.woff
+|   |       |       HelveticaNeueLTStd-BdIt.woff2
+|   |       |       HelveticaNeueLTStd-BdOu.woff
+|   |       |       HelveticaNeueLTStd-BdOu.woff2
+|   |       |       HelveticaNeueLTStd-Blk.woff
+|   |       |       HelveticaNeueLTStd-Blk.woff2
+|   |       |       HelveticaNeueLTStd-BlkCn.woff
+|   |       |       HelveticaNeueLTStd-BlkCn.woff2
+|   |       |       HelveticaNeueLTStd-BlkCnO.woff
+|   |       |       HelveticaNeueLTStd-BlkCnO.woff2
+|   |       |       HelveticaNeueLTStd-BlkEx.woff
+|   |       |       HelveticaNeueLTStd-BlkEx.woff2
+|   |       |       HelveticaNeueLTStd-BlkExO.woff
+|   |       |       HelveticaNeueLTStd-BlkExO.woff2
+|   |       |       HelveticaNeueLTStd-BlkIt.woff
+|   |       |       HelveticaNeueLTStd-BlkIt.woff2
+|   |       |       HelveticaNeueLTStd-Cn.woff
+|   |       |       HelveticaNeueLTStd-Cn.woff2
+|   |       |       HelveticaNeueLTStd-CnO.woff
+|   |       |       HelveticaNeueLTStd-CnO.woff2
+|   |       |       HelveticaNeueLTStd-Ex.woff
+|   |       |       HelveticaNeueLTStd-Ex.woff2
+|   |       |       HelveticaNeueLTStd-ExO.woff
+|   |       |       HelveticaNeueLTStd-ExO.woff2
+|   |       |       HelveticaNeueLTStd-Hv.woff
+|   |       |       HelveticaNeueLTStd-Hv.woff2
+|   |       |       HelveticaNeueLTStd-HvCn.woff
+|   |       |       HelveticaNeueLTStd-HvCn.woff2
+|   |       |       HelveticaNeueLTStd-HvCnO.woff
+|   |       |       HelveticaNeueLTStd-HvCnO.woff2
+|   |       |       HelveticaNeueLTStd-HvEx.woff
+|   |       |       HelveticaNeueLTStd-HvEx.woff2
+|   |       |       HelveticaNeueLTStd-HvExO.woff
+|   |       |       HelveticaNeueLTStd-HvExO.woff2
+|   |       |       HelveticaNeueLTStd-HvIt.woff
+|   |       |       HelveticaNeueLTStd-HvIt.woff2
+|   |       |       HelveticaNeueLTStd-It.woff
+|   |       |       HelveticaNeueLTStd-It.woff2
+|   |       |       HelveticaNeueLTStd-Lt.woff
+|   |       |       HelveticaNeueLTStd-Lt.woff2
+|   |       |       HelveticaNeueLTStd-LtCn.woff
+|   |       |       HelveticaNeueLTStd-LtCn.woff2
+|   |       |       HelveticaNeueLTStd-LtCnO.woff
+|   |       |       HelveticaNeueLTStd-LtCnO.woff2
+|   |       |       HelveticaNeueLTStd-LtEx.woff
+|   |       |       HelveticaNeueLTStd-LtEx.woff2
+|   |       |       HelveticaNeueLTStd-LtExO.woff
+|   |       |       HelveticaNeueLTStd-LtExO.woff2
+|   |       |       HelveticaNeueLTStd-LtIt.woff
+|   |       |       HelveticaNeueLTStd-LtIt.woff2
+|   |       |       HelveticaNeueLTStd-Md.woff
+|   |       |       HelveticaNeueLTStd-Md.woff2
+|   |       |       HelveticaNeueLTStd-MdCn.woff
+|   |       |       HelveticaNeueLTStd-MdCn.woff2
+|   |       |       HelveticaNeueLTStd-MdCnO.woff
+|   |       |       HelveticaNeueLTStd-MdCnO.woff2
+|   |       |       HelveticaNeueLTStd-MdEx.woff
+|   |       |       HelveticaNeueLTStd-MdEx.woff2
+|   |       |       HelveticaNeueLTStd-MdExO.woff
+|   |       |       HelveticaNeueLTStd-MdExO.woff2
+|   |       |       HelveticaNeueLTStd-MdIt.woff
+|   |       |       HelveticaNeueLTStd-MdIt.woff2
+|   |       |       HelveticaNeueLTStd-Roman.woff
+|   |       |       HelveticaNeueLTStd-Roman.woff2
+|   |       |       HelveticaNeueLTStd-Th.woff
+|   |       |       HelveticaNeueLTStd-Th.woff2
+|   |       |       HelveticaNeueLTStd-ThCn.woff
+|   |       |       HelveticaNeueLTStd-ThCn.woff2
+|   |       |       HelveticaNeueLTStd-ThCnO.woff
+|   |       |       HelveticaNeueLTStd-ThCnO.woff2
+|   |       |       HelveticaNeueLTStd-ThEx.woff
+|   |       |       HelveticaNeueLTStd-ThEx.woff2
+|   |       |       HelveticaNeueLTStd-ThExO.woff
+|   |       |       HelveticaNeueLTStd-ThExO.woff2
+|   |       |       HelveticaNeueLTStd-ThIt.woff
+|   |       |       HelveticaNeueLTStd-ThIt.woff2
+|   |       |       HelveticaNeueLTStd-UltLt.woff
+|   |       |       HelveticaNeueLTStd-UltLt.woff2
+|   |       |       HelveticaNeueLTStd-UltLtCn.woff
+|   |       |       HelveticaNeueLTStd-UltLtCn.woff2
+|   |       |       HelveticaNeueLTStd-UltLtCnO.woff
+|   |       |       HelveticaNeueLTStd-UltLtCnO.woff2
+|   |       |       HelveticaNeueLTStd-UltLtEx.woff
+|   |       |       HelveticaNeueLTStd-UltLtEx.woff2
+|   |       |       HelveticaNeueLTStd-UltLtExO.woff
+|   |       |       HelveticaNeueLTStd-UltLtExO.woff2
+|   |       |       HelveticaNeueLTStd-UltLtIt.woff
+|   |       |       HelveticaNeueLTStd-UltLtIt.woff2
+|   |       |       HelveticaNeueLTStd-XBlkCn.woff
+|   |       |       HelveticaNeueLTStd-XBlkCn.woff2
+|   |       |       HelveticaNeueLTStd-XBlkCnO.woff
+|   |       |       HelveticaNeueLTStd-XBlkCnO.woff2
+|   |       |       stylesheet.css
+|   |       |       
+|   |       +---images
+|   |       |   |   logo.svg
+|   |       |   |   
+|   |       |   \---screenshort
+|   |       |           copy.png
+|   |       |           logo.png
+|   |       |           slider.png
+|   |       |           
+|   |       \---js
+|   |           |   bootstrap.min.js
+|   |           |   contact.js
+|   |           |   metisMenu.min.js
+|   |           |   owl.carousel.min.js
+|   |           |   scripts.js
+|   |           |   
+|   |           \---vendor
+|   |                   jquery-2.2.4.min.js
+|   |                   modernizr-2.8.3.min.js
+|   |                   popper.min.js
+|   |                   
+|   \---techco
+|       |   .env
+|       |   package-lock.json
+|       |   package.json
+|       |   README.md
+|       |   
+|       +---public
+|       |       favicon.svg
+|       |       index.html
+|       |       logo192.png
+|       |       logo512.png
+|       |       manifest.json
+|       |       robots.txt
+|       |       
+|       \---src
+|           |   App.css
+|           |   App.js
+|           |   App.test.js
+|           |   index.css
+|           |   index.js
+|           |   logo.svg
+|           |   reportWebVitals.js
+|           |   setupTests.js
+|           |   
+|           +---api
+|           |       blogs.js
+|           |       project.js
+|           |       service.js
+|           |       team.js
+|           |       
+|           +---components
+|           |   +---about
+|           |   |       about.js
+|           |   |       
+|           |   +---BlogDetails
+|           |   |       BlogDetails.js
+|           |   |       
+|           |   +---BlogList
+|           |   |       index.js
+|           |   |       
+|           |   +---BlogSection
+|           |   |       BlogSection.js
+|           |   |       
+|           |   +---BlogSidebar
+|           |   |       index.js
+|           |   |       
+|           |   +---business-consulting-components
+|           |   |   +---BusinessBlogSection
+|           |   |   |       BusinessBlogSection.js
+|           |   |   |       
+|           |   |   +---BusinessContact
+|           |   |   |       BusinessContact.js
+|           |   |   |       
+|           |   |   +---BusinessFooter
+|           |   |   |       BusinessFooter.js
+|           |   |   |       
+|           |   |   +---BusinessTestimonial
+|           |   |   |       BusinessTestimonial.js
+|           |   |   |       
+|           |   |   +---ConsultingService
+|           |   |   |       ConsultingService.js
+|           |   |   |       
+|           |   |   +---EmpoweringSuccess
+|           |   |   |       EmpoweringSuccess.js
+|           |   |   |       
+|           |   |   \---PartnerSection
+|           |   |           PartnerSection.js
+|           |   |           
+|           |   +---ContactFrom
+|           |   |       ContactForm.js
+|           |   |       
+|           |   +---ContactSection
+|           |   |       index.js
+|           |   |       
+|           |   +---CtaSection
+|           |   |       CtaSection.js
+|           |   |       
+|           |   +---FaqSection
+|           |   |       FaqSection.js
+|           |   |       
+|           |   +---FeaturesSection
+|           |   |       FeaturesSection.js
+|           |   |       
+|           |   +---footer
+|           |   |       Footer.js
+|           |   |       
+|           |   +---FunFact
+|           |   |       FunFact.js
+|           |   |       
+|           |   +---header
+|           |   |       Header.js
+|           |   |       
+|           |   +---Header2
+|           |   |       Header2.js
+|           |   |       
+|           |   +---header3
+|           |   |       Header3.js
+|           |   |       
+|           |   +---hero
+|           |   |       hero.js
+|           |   |       
+|           |   +---hero2
+|           |   |       hero2.js
+|           |   |       
+|           |   +---hero3
+|           |   |       hero3.js
+|           |   |       
+|           |   +---MobileMenu
+|           |   |       MobileMenu.js
+|           |   |       
+|           |   +---ModalVideo
+|           |   |       index.js
+|           |   |       
+|           |   +---pagetitle
+|           |   |       PageTitle.js
+|           |   |       
+|           |   +---PartnerSection
+|           |   |       index.js
+|           |   |       
+|           |   +---PolicySection
+|           |   |       PolicySection.js
+|           |   |       
+|           |   +---ProjectSection
+|           |   |       ProjectSection.js
+|           |   |       
+|           |   +---scrollbar
+|           |   |       scrollbar.js
+|           |   |       style.css
+|           |   |       
+|           |   +---ServiceSection
+|           |   |       ServiceSection.js
+|           |   |       
+|           |   +---software-company-components
+|           |   |   +---about
+|           |   |   |       about.js
+|           |   |   |       
+|           |   |   +---BlogSection
+|           |   |   |       BlogSection.js
+|           |   |   |       
+|           |   |   +---ContactFrom
+|           |   |   |       ContactForm.js
+|           |   |   |       
+|           |   |   +---ContactSection
+|           |   |   |       index.js
+|           |   |   |       
+|           |   |   +---FaqSection
+|           |   |   |       FaqSection.js
+|           |   |   |       
+|           |   |   +---FeaturePartners
+|           |   |   |       index.js
+|           |   |   |       
+|           |   |   +---Footer
+|           |   |   |       Footer.js
+|           |   |   |       
+|           |   |   +---ProcessTechnology
+|           |   |   |       ProcessTechnology.js
+|           |   |   |       
+|           |   |   +---ServiceSection
+|           |   |   |       ServiceSection.js
+|           |   |   |       
+|           |   |   +---TechnologySection
+|           |   |   |       TechnologySection.js
+|           |   |   |       
+|           |   |   \---Testimonial
+|           |   |           Testimonial.js
+|           |   |           
+|           |   +---TeamSection
+|           |   |       TeamSection.js
+|           |   |       
+|           |   \---Testimonial
+|           |           Testimonial.js
+|           |           
+|           +---css
+|           |       animate.css
+|           |       custom-animation.css
+|           |       flaticon.css
+|           |       fontawesome.css
+|           |       themify-icons.css
+|           |       
+|           +---fonts
+|           |       Axiforma-Bold.ttf
+|           |       Axiforma-Medium.ttf
+|           |       Axiforma-Regular.ttf
+|           |       Axiforma-SemiBold.ttf
+|           |       fa-brands-400.ttf
+|           |       fa-light-300.ttf
+|           |       fa-regular-400.ttf
+|           |       fa-solid-900.ttf
+|           |       license.txt
+|           |       slick.eot
+|           |       slick.svg
+|           |       slick.ttf
+|           |       slick.woff
+|           |       themify.eot
+|           |       themify.svg
+|           |       themify.ttf
+|           |       themify.woff
+|           |       
+|           +---images
+|           |   |   .DS_Store
+|           |   |   itflow_page_thumbnail.webp
+|           |   |   itflow_page_thumbnail_2.webp
+|           |   |   
+|           |   +---about
+|           |   |       about_image_1.webp
+|           |   |       about_image_10.webp
+|           |   |       about_image_11.webp
+|           |   |       about_image_2.webp
+|           |   |       about_image_3.webp
+|           |   |       about_image_4.webp
+|           |   |       about_image_5.webp
+|           |   |       about_image_6.webp
+|           |   |       about_image_7.webp
+|           |   |       about_image_8.webp
+|           |   |       about_image_9.webp
+|           |   |       
+|           |   +---avatar
+|           |   |       .DS_Store
+|           |   |       avatar_1.webp
+|           |   |       avatar_10.webp
+|           |   |       avatar_11.webp
+|           |   |       avatar_2.webp
+|           |   |       avatar_3.webp
+|           |   |       avatar_4.webp
+|           |   |       avatar_5.webp
+|           |   |       avatar_6.webp
+|           |   |       avatar_7.webp
+|           |   |       avatar_8.webp
+|           |   |       avatar_9.webp
+|           |   |       
+|           |   +---backgrounds
+|           |   |       bg_image_1.webp
+|           |   |       bg_image_2.webp
+|           |   |       bg_image_3.webp
+|           |   |       bg_image_4.webp
+|           |   |       bg_image_5.webp
+|           |   |       
+|           |   +---blog
+|           |   |       blog_post_image_1.webp
+|           |   |       blog_post_image_10.webp
+|           |   |       blog_post_image_11.webp
+|           |   |       blog_post_image_12.webp
+|           |   |       blog_post_image_13.webp
+|           |   |       blog_post_image_14.webp
+|           |   |       blog_post_image_15.webp
+|           |   |       blog_post_image_16.webp
+|           |   |       blog_post_image_2.webp
+|           |   |       blog_post_image_3.webp
+|           |   |       blog_post_image_4.webp
+|           |   |       blog_post_image_5.webp
+|           |   |       blog_post_image_6.webp
+|           |   |       blog_post_image_7.webp
+|           |   |       blog_post_image_8.webp
+|           |   |       blog_post_image_9.webp
+|           |   |       
+|           |   +---case
+|           |   |       case_image_1.webp
+|           |   |       case_image_2.webp
+|           |   |       case_image_3.webp
+|           |   |       case_image_4.webp
+|           |   |       icon_angular.svg
+|           |   |       icon_elephent.svg
+|           |   |       icon_netcore.svg
+|           |   |       icon_python.svg
+|           |   |       vuejs.svg
+|           |   |       
+|           |   +---clients
+|           |   |       client_logo_1.webp
+|           |   |       client_logo_10.webp
+|           |   |       client_logo_2.webp
+|           |   |       client_logo_3.webp
+|           |   |       client_logo_4.webp
+|           |   |       client_logo_5.webp
+|           |   |       client_logo_6.webp
+|           |   |       client_logo_7.webp
+|           |   |       client_logo_8.webp
+|           |   |       client_logo_9.webp
+|           |   |       
+|           |   +---flag
+|           |   |       tinified.zip
+|           |   |       ukraine_flag.webp
+|           |   |       
+|           |   +---hero
+|           |   |       business_consulting_hero_image_1.webp
+|           |   |       business_consulting_hero_image_2.webp
+|           |   |       business_consulting_hero_section_bg.jpg
+|           |   |       circle_engine_1.webp
+|           |   |       circle_engine_2.webp
+|           |   |       circle_engine_3.webp
+|           |   |       circle_engine_4.png
+|           |   |       circle_engine_4.webp
+|           |   |       it_solution_hero_image_1.webp
+|           |   |       it_solution_hero_image_2.webp
+|           |   |       logo_google.svg
+|           |   |       shape_image_1.webp
+|           |   |       shape_image_2.webp
+|           |   |       shape_image_3.webp
+|           |   |       shape_image_4.webp
+|           |   |       
+|           |   +---icons
+|           |   |       best_offer.svg.svg
+|           |   |       icon_analisis_2.svg
+|           |   |       icon_analysis.svg
+|           |   |       icon_bookmark.svg
+|           |   |       icon_box.svg
+|           |   |       icon_bug.svg
+|           |   |       icon_building.svg
+|           |   |       icon_bulb.svg
+|           |   |       icon_bulb_2.svg
+|           |   |       icon_c.svg
+|           |   |       icon_calendar.svg
+|           |   |       icon_calendar_2.svg
+|           |   |       icon_calling.svg
+|           |   |       icon_calling_2.svg
+|           |   |       icon_chart.svg
+|           |   |       icon_chart_2.svg
+|           |   |       icon_chat.svg
+|           |   |       icon_check.svg
+|           |   |       icon_check_2.svg
+|           |   |       icon_check_3.svg
+|           |   |       icon_clock.svg
+|           |   |       icon_code.svg
+|           |   |       icon_c_plus.svg
+|           |   |       icon_dart_board.svg
+|           |   |       icon_dart_board_2.svg
+|           |   |       icon_doc.svg
+|           |   |       icon_dollar.svg
+|           |   |       icon_dollar_2.svg
+|           |   |       icon_eye.svg
+|           |   |       icon_facebook.svg
+|           |   |       icon_g2.svg
+|           |   |       icon_g318.svg
+|           |   |       icon_global.svg
+|           |   |       icon_hand_shake.svg
+|           |   |       icon_head.svg
+|           |   |       icon_headphone.svg
+|           |   |       icon_headphone_2.svg
+|           |   |       icon_instagram.svg
+|           |   |       icon_java.svg
+|           |   |       icon_javascript.svg
+|           |   |       icon_laravel.svg
+|           |   |       icon_layer.svg
+|           |   |       icon_leaf.svg
+|           |   |       icon_like.svg
+|           |   |       icon_link.svg
+|           |   |       icon_linkedin.svg
+|           |   |       icon_mail.svg
+|           |   |       icon_mail_2.svg
+|           |   |       icon_mail_3.svg
+|           |   |       icon_map_mark.svg
+|           |   |       icon_map_mark_2.svg
+|           |   |       icon_meeting.svg
+|           |   |       icon_microscope.svg
+|           |   |       icon_monitor.svg
+|           |   |       icon_monitor_2.svg
+|           |   |       icon_pen.svg
+|           |   |       icon_phone.svg
+|           |   |       icon_php.svg
+|           |   |       icon_process.svg
+|           |   |       icon_programming.svg
+|           |   |       icon_programming_tree.svg
+|           |   |       icon_python.svg
+|           |   |       icon_quote.svg
+|           |   |       icon_quote_2.svg
+|           |   |       icon_react_js.svg
+|           |   |       icon_receipt_add.svg
+|           |   |       icon_ruby.svg
+|           |   |       icon_search.svg
+|           |   |       icon_speed_miter.svg
+|           |   |       icon_stars_trustpilot.svg
+|           |   |       icon_swift.svg
+|           |   |       icon_tag.svg
+|           |   |       icon_tag_2.svg
+|           |   |       icon_target.svg
+|           |   |       icon_twitter_x.svg
+|           |   |       icon_typescript.svg
+|           |   |       icon_user.svg
+|           |   |       icon_users.svg
+|           |   |       icon_user_2.svg
+|           |   |       icon_user_3.svg
+|           |   |       icon_user_check.svg
+|           |   |       icon_user_rating.svg
+|           |   |       icon_wallet.svg
+|           |   |       icon_wifi.svg
+|           |   |       
+|           |   +---portfolio
+|           |   |       portfolio_details_image_1.webp
+|           |   |       portfolio_item_image_1.webp
+|           |   |       portfolio_item_image_10.webp
+|           |   |       portfolio_item_image_11.webp
+|           |   |       portfolio_item_image_2.webp
+|           |   |       portfolio_item_image_3.webp
+|           |   |       portfolio_item_image_4.webp
+|           |   |       portfolio_item_image_5.webp
+|           |   |       portfolio_item_image_6.webp
+|           |   |       portfolio_item_image_7.webp
+|           |   |       portfolio_item_image_8.webp
+|           |   |       portfolio_item_image_9.webp
+|           |   |       
+|           |   +---services
+|           |   |       service_details_image_1.webp
+|           |   |       service_details_image_2.webp
+|           |   |       service_details_image_3.webp
+|           |   |       service_details_image_4.webp
+|           |   |       service_details_image_5.webp
+|           |   |       service_image_1.webp
+|           |   |       service_image_2.webp
+|           |   |       service_image_3.webp
+|           |   |       service_image_4.webp
+|           |   |       service_image_5.webp
+|           |   |       service_image_6.webp
+|           |   |       service_image_7.webp
+|           |   |       service_image_8.webp
+|           |   |       shape_line_5.png
+|           |   |       shape_line_6.png
+|           |   |       
+|           |   +---shapes
+|           |   |       bg_pattern_1.svg
+|           |   |       bg_pattern_2.svg
+|           |   |       bg_pattern_3.svg
+|           |   |       bg_pattern_4.svg
+|           |   |       it_solution_hero_bg_1.svg
+|           |   |       shape_angle_1.webp
+|           |   |       shape_angle_2.webp
+|           |   |       shape_angle_3.webp
+|           |   |       shape_angle_4.webp
+|           |   |       shape_arrow_left.svg
+|           |   |       shape_arrow_right.svg
+|           |   |       shape_bg_1.webp
+|           |   |       shape_line.webp
+|           |   |       shape_line_2.png
+|           |   |       shape_line_2.svg
+|           |   |       shape_line_3.png
+|           |   |       shape_line_3.svg
+|           |   |       shape_line_4.png
+|           |   |       shape_line_4.svg
+|           |   |       shape_line_5.png
+|           |   |       shape_line_5.svg
+|           |   |       shape_line_6.png
+|           |   |       shape_line_6.svg
+|           |   |       shape_line_7.png
+|           |   |       shape_line_7.svg
+|           |   |       shape_polygon.webp
+|           |   |       shape_space_1.svg
+|           |   |       shape_space_2.svg
+|           |   |       shape_space_3.svg
+|           |   |       shape_space_4.svg
+|           |   |       shape_space_5.svg
+|           |   |       shape_space_6.svg
+|           |   |       shape_title_under_line.svg
+|           |   |       
+|           |   +---site_logo
+|           |   |       favourite_icon.svg
+|           |   |       favourite_icon_2.svg
+|           |   |       site_logo.svg
+|           |   |       site_logo_2.svg
+|           |   |       site_logo_3.svg
+|           |   |       
+|           |   \---team
+|           |           team_cartoon_image.webp
+|           |           team_map.webp
+|           |           team_member_image_1.webp
+|           |           team_member_image_2.webp
+|           |           team_member_image_3.webp
+|           |           team_member_image_4.webp
+|           |           team_member_image_5.webp
+|           |           
+|           +---main-component
+|           |   +---AboutUsPage
+|           |   |       AboutUsPage.js
+|           |   |       Policy.js
+|           |   |       WhyUs.js
+|           |   |       
+|           |   +---App
+|           |   |       App.js
+|           |   |       
+|           |   +---BlogDetails
+|           |   |       BlogDetails.js
+|           |   |       
+|           |   +---BlogPage
+|           |   |       BlogPage.js
+|           |   |       
+|           |   +---ContactPage
+|           |   |       ContactPage.js
+|           |   |       
+|           |   +---HomePage
+|           |   |       HomePage.js
+|           |   |       
+|           |   +---HomePage2
+|           |   |       HomePage2.js
+|           |   |       
+|           |   +---HomePage3
+|           |   |       HomePage3.js
+|           |   |       
+|           |   +---PortfolioPage
+|           |   |       PortfolioPage.js
+|           |   |       
+|           |   +---PortfolioSinglePage
+|           |   |       PortfolioSinglePage.js
+|           |   |       
+|           |   +---PricingPage
+|           |   |       Policy.js
+|           |   |       PricingPage.js
+|           |   |       
+|           |   +---router
+|           |   |       index.js
+|           |   |       
+|           |   +---ServicePage
+|           |   |       ServicePage.js
+|           |   |       
+|           |   +---ServiceSinglePage
+|           |   |       ServiceSinglePage.js
+|           |   |       
+|           |   +---TeamPage
+|           |   |       TeamPage.js
+|           |   |       
+|           |   \---TeamSinglePage
+|           |           TeamSinglePage.js
+|           |           
+|           \---sass
+|               |   style.scss
+|               |   _fonts.scss
+|               |   _reset.scss
+|               |   _responsive.scss
+|               |   _variable.scss
+|               |   
+|               +---components
+|               |       _blog.scss
+|               |       _calltoaction.scss
+|               |       _case.scss
+|               |       _clientlogo.scss
+|               |       _hero.scss
+|               |       _policy.scss
+|               |       _portfolio.scss
+|               |       _review.scss
+|               |       _service.scss
+|               |       _team.scss
+|               |       
+|               +---elements
+|               |       _accordion.scss
+|               |       _animation.scss
+|               |       _authorbox.scss
+|               |       _backtotop.scss
+|               |       _button.scss
+|               |       _carousel.scss
+|               |       _form.scss
+|               |       _funfact.scss
+|               |       _iconblock.scss
+|               |       _iconbox.scss
+|               |       _list.scss
+|               |       _pagination.scss
+|               |       _rating.scss
+|               |       _social.scss
+|               |       _space.scss
+|               |       _tab.scss
+|               |       _typography.scss
+|               |       _video.scss
+|               |       
+|               +---template-parts
+|               |       _footer.scss
+|               |       _header.scss
+|               |       _pagebanner.scss
+|               |       _sidebar.scss
+|               |       
+|               \---templates
+|                       _about.scss
+|                       _contact.scss
+|                       _details.scss
+|                       _home.scss
+|                       _pricing.scss
+|                       
+\---__MACOSX
+    |   ._techco-react-package
+    |   
+    \---techco-react-package
+        |   ._.DS_Store
+        |   ._react-documantation
+        |   ._techco
+        |   
+        +---react-documantation
+        |   |   ._assets
+        |   |   ._components.html
+        |   |   ._index.html
+        |   |   ._installation.html
+        |   |   ._resources.html
+        |   |   ._structure.html
+        |   |   
+        |   \---assets
+        |       |   ._css
+        |       |   ._fonts
+        |       |   ._images
+        |       |   ._js
+        |       |   
+        |       +---css
+        |       |       ._bootstrap.min.css
+        |       |       ._font-awesome.min.css
+        |       |       ._responsive.css
+        |       |       ._styles.css
+        |       |       
+        |       +---fonts
+        |       |       ._fontawesome-webfont.eot
+        |       |       ._fontawesome-webfont.svg
+        |       |       ._fontawesome-webfont.ttf
+        |       |       ._fontawesome-webfont.woff
+        |       |       ._fontawesome-webfont.woff2
+        |       |       ._FontAwesome.otf
+        |       |       ._HelveticaNeueLTStd-Bd.woff
+        |       |       ._HelveticaNeueLTStd-Bd.woff2
+        |       |       ._HelveticaNeueLTStd-BdCn.woff
+        |       |       ._HelveticaNeueLTStd-BdCn.woff2
+        |       |       ._HelveticaNeueLTStd-BdCnO.woff
+        |       |       ._HelveticaNeueLTStd-BdCnO.woff2
+        |       |       ._HelveticaNeueLTStd-BdEx.woff
+        |       |       ._HelveticaNeueLTStd-BdEx.woff2
+        |       |       ._HelveticaNeueLTStd-BdExO.woff
+        |       |       ._HelveticaNeueLTStd-BdExO.woff2
+        |       |       ._HelveticaNeueLTStd-BdIt.woff
+        |       |       ._HelveticaNeueLTStd-BdIt.woff2
+        |       |       ._HelveticaNeueLTStd-BdOu.woff
+        |       |       ._HelveticaNeueLTStd-BdOu.woff2
+        |       |       ._HelveticaNeueLTStd-Blk.woff
+        |       |       ._HelveticaNeueLTStd-Blk.woff2
+        |       |       ._HelveticaNeueLTStd-BlkCn.woff
+        |       |       ._HelveticaNeueLTStd-BlkCn.woff2
+        |       |       ._HelveticaNeueLTStd-BlkCnO.woff
+        |       |       ._HelveticaNeueLTStd-BlkCnO.woff2
+        |       |       ._HelveticaNeueLTStd-BlkEx.woff
+        |       |       ._HelveticaNeueLTStd-BlkEx.woff2
+        |       |       ._HelveticaNeueLTStd-BlkExO.woff
+        |       |       ._HelveticaNeueLTStd-BlkExO.woff2
+        |       |       ._HelveticaNeueLTStd-BlkIt.woff
+        |       |       ._HelveticaNeueLTStd-BlkIt.woff2
+        |       |       ._HelveticaNeueLTStd-Cn.woff
+        |       |       ._HelveticaNeueLTStd-Cn.woff2
+        |       |       ._HelveticaNeueLTStd-CnO.woff
+        |       |       ._HelveticaNeueLTStd-CnO.woff2
+        |       |       ._HelveticaNeueLTStd-Ex.woff
+        |       |       ._HelveticaNeueLTStd-Ex.woff2
+        |       |       ._HelveticaNeueLTStd-ExO.woff
+        |       |       ._HelveticaNeueLTStd-ExO.woff2
+        |       |       ._HelveticaNeueLTStd-Hv.woff
+        |       |       ._HelveticaNeueLTStd-Hv.woff2
+        |       |       ._HelveticaNeueLTStd-HvCn.woff
+        |       |       ._HelveticaNeueLTStd-HvCn.woff2
+        |       |       ._HelveticaNeueLTStd-HvCnO.woff
+        |       |       ._HelveticaNeueLTStd-HvCnO.woff2
+        |       |       ._HelveticaNeueLTStd-HvEx.woff
+        |       |       ._HelveticaNeueLTStd-HvEx.woff2
+        |       |       ._HelveticaNeueLTStd-HvExO.woff
+        |       |       ._HelveticaNeueLTStd-HvExO.woff2
+        |       |       ._HelveticaNeueLTStd-HvIt.woff
+        |       |       ._HelveticaNeueLTStd-HvIt.woff2
+        |       |       ._HelveticaNeueLTStd-It.woff
+        |       |       ._HelveticaNeueLTStd-It.woff2
+        |       |       ._HelveticaNeueLTStd-Lt.woff
+        |       |       ._HelveticaNeueLTStd-Lt.woff2
+        |       |       ._HelveticaNeueLTStd-LtCn.woff
+        |       |       ._HelveticaNeueLTStd-LtCn.woff2
+        |       |       ._HelveticaNeueLTStd-LtCnO.woff
+        |       |       ._HelveticaNeueLTStd-LtCnO.woff2
+        |       |       ._HelveticaNeueLTStd-LtEx.woff
+        |       |       ._HelveticaNeueLTStd-LtEx.woff2
+        |       |       ._HelveticaNeueLTStd-LtExO.woff
+        |       |       ._HelveticaNeueLTStd-LtExO.woff2
+        |       |       ._HelveticaNeueLTStd-LtIt.woff
+        |       |       ._HelveticaNeueLTStd-LtIt.woff2
+        |       |       ._HelveticaNeueLTStd-Md.woff
+        |       |       ._HelveticaNeueLTStd-Md.woff2
+        |       |       ._HelveticaNeueLTStd-MdCn.woff
+        |       |       ._HelveticaNeueLTStd-MdCn.woff2
+        |       |       ._HelveticaNeueLTStd-MdCnO.woff
+        |       |       ._HelveticaNeueLTStd-MdCnO.woff2
+        |       |       ._HelveticaNeueLTStd-MdEx.woff
+        |       |       ._HelveticaNeueLTStd-MdEx.woff2
+        |       |       ._HelveticaNeueLTStd-MdExO.woff
+        |       |       ._HelveticaNeueLTStd-MdExO.woff2
+        |       |       ._HelveticaNeueLTStd-MdIt.woff
+        |       |       ._HelveticaNeueLTStd-MdIt.woff2
+        |       |       ._HelveticaNeueLTStd-Roman.woff
+        |       |       ._HelveticaNeueLTStd-Roman.woff2
+        |       |       ._HelveticaNeueLTStd-Th.woff
+        |       |       ._HelveticaNeueLTStd-Th.woff2
+        |       |       ._HelveticaNeueLTStd-ThCn.woff
+        |       |       ._HelveticaNeueLTStd-ThCn.woff2
+        |       |       ._HelveticaNeueLTStd-ThCnO.woff
+        |       |       ._HelveticaNeueLTStd-ThCnO.woff2
+        |       |       ._HelveticaNeueLTStd-ThEx.woff
+        |       |       ._HelveticaNeueLTStd-ThEx.woff2
+        |       |       ._HelveticaNeueLTStd-ThExO.woff
+        |       |       ._HelveticaNeueLTStd-ThExO.woff2
+        |       |       ._HelveticaNeueLTStd-ThIt.woff
+        |       |       ._HelveticaNeueLTStd-ThIt.woff2
+        |       |       ._HelveticaNeueLTStd-UltLt.woff
+        |       |       ._HelveticaNeueLTStd-UltLt.woff2
+        |       |       ._HelveticaNeueLTStd-UltLtCn.woff
+        |       |       ._HelveticaNeueLTStd-UltLtCn.woff2
+        |       |       ._HelveticaNeueLTStd-UltLtCnO.woff
+        |       |       ._HelveticaNeueLTStd-UltLtCnO.woff2
+        |       |       ._HelveticaNeueLTStd-UltLtEx.woff
+        |       |       ._HelveticaNeueLTStd-UltLtEx.woff2
+        |       |       ._HelveticaNeueLTStd-UltLtExO.woff
+        |       |       ._HelveticaNeueLTStd-UltLtExO.woff2
+        |       |       ._HelveticaNeueLTStd-UltLtIt.woff
+        |       |       ._HelveticaNeueLTStd-UltLtIt.woff2
+        |       |       ._HelveticaNeueLTStd-XBlkCn.woff
+        |       |       ._HelveticaNeueLTStd-XBlkCn.woff2
+        |       |       ._HelveticaNeueLTStd-XBlkCnO.woff
+        |       |       ._HelveticaNeueLTStd-XBlkCnO.woff2
+        |       |       ._stylesheet.css
+        |       |       
+        |       +---images
+        |       |   |   ._logo.svg
+        |       |   |   ._screenshort
+        |       |   |   
+        |       |   \---screenshort
+        |       |           ._copy.png
+        |       |           ._logo.png
+        |       |           ._slider.png
+        |       |           
+        |       \---js
+        |           |   ._bootstrap.min.js
+        |           |   ._contact.js
+        |           |   ._metisMenu.min.js
+        |           |   ._owl.carousel.min.js
+        |           |   ._scripts.js
+        |           |   ._vendor
+        |           |   
+        |           \---vendor
+        |                   ._jquery-2.2.4.min.js
+        |                   ._modernizr-2.8.3.min.js
+        |                   ._popper.min.js
+        |                   
+        \---techco
+            |   ._.env
+            |   ._package-lock.json
+            |   ._package.json
+            |   ._public
+            |   ._README.md
+            |   ._src
+            |   
+            +---public
+            |       ._favicon.svg
+            |       ._index.html
+            |       ._logo192.png
+            |       ._logo512.png
+            |       ._manifest.json
+            |       ._robots.txt
+            |       
+            \---src
+                |   ._api
+                |   ._App.css
+                |   ._App.js
+                |   ._App.test.js
+                |   ._components
+                |   ._css
+                |   ._fonts
+                |   ._images
+                |   ._index.css
+                |   ._index.js
+                |   ._logo.svg
+                |   ._main-component
+                |   ._reportWebVitals.js
+                |   ._sass
+                |   ._setupTests.js
+                |   
+                +---api
+                |       ._blogs.js
+                |       ._project.js
+                |       ._service.js
+                |       ._team.js
+                |       
+                +---components
+                |   |   ._about
+                |   |   ._BlogDetails
+                |   |   ._BlogList
+                |   |   ._BlogSection
+                |   |   ._BlogSidebar
+                |   |   ._business-consulting-components
+                |   |   ._ContactFrom
+                |   |   ._ContactSection
+                |   |   ._CtaSection
+                |   |   ._FaqSection
+                |   |   ._FeaturesSection
+                |   |   ._footer
+                |   |   ._FunFact
+                |   |   ._header
+                |   |   ._Header2
+                |   |   ._header3
+                |   |   ._hero
+                |   |   ._hero2
+                |   |   ._hero3
+                |   |   ._MobileMenu
+                |   |   ._ModalVideo
+                |   |   ._pagetitle
+                |   |   ._PartnerSection
+                |   |   ._PolicySection
+                |   |   ._ProjectSection
+                |   |   ._scrollbar
+                |   |   ._ServiceSection
+                |   |   ._software-company-components
+                |   |   ._TeamSection
+                |   |   ._Testimonial
+                |   |   
+                |   +---about
+                |   |       ._about.js
+                |   |       
+                |   +---BlogDetails
+                |   |       ._BlogDetails.js
+                |   |       
+                |   +---BlogList
+                |   |       ._index.js
+                |   |       
+                |   +---BlogSection
+                |   |       ._BlogSection.js
+                |   |       
+                |   +---BlogSidebar
+                |   |       ._index.js
+                |   |       
+                |   +---business-consulting-components
+                |   |   |   ._BusinessBlogSection
+                |   |   |   ._BusinessContact
+                |   |   |   ._BusinessFooter
+                |   |   |   ._BusinessTestimonial
+                |   |   |   ._ConsultingService
+                |   |   |   ._EmpoweringSuccess
+                |   |   |   ._PartnerSection
+                |   |   |   
+                |   |   +---BusinessBlogSection
+                |   |   |       ._BusinessBlogSection.js
+                |   |   |       
+                |   |   +---BusinessContact
+                |   |   |       ._BusinessContact.js
+                |   |   |       
+                |   |   +---BusinessFooter
+                |   |   |       ._BusinessFooter.js
+                |   |   |       
+                |   |   +---BusinessTestimonial
+                |   |   |       ._BusinessTestimonial.js
+                |   |   |       
+                |   |   +---ConsultingService
+                |   |   |       ._ConsultingService.js
+                |   |   |       
+                |   |   +---EmpoweringSuccess
+                |   |   |       ._EmpoweringSuccess.js
+                |   |   |       
+                |   |   \---PartnerSection
+                |   |           ._PartnerSection.js
+                |   |           
+                |   +---ContactFrom
+                |   |       ._ContactForm.js
+                |   |       
+                |   +---ContactSection
+                |   |       ._index.js
+                |   |       
+                |   +---CtaSection
+                |   |       ._CtaSection.js
+                |   |       
+                |   +---FaqSection
+                |   |       ._FaqSection.js
+                |   |       
+                |   +---FeaturesSection
+                |   |       ._FeaturesSection.js
+                |   |       
+                |   +---footer
+                |   |       ._Footer.js
+                |   |       
+                |   +---FunFact
+                |   |       ._FunFact.js
+                |   |       
+                |   +---header
+                |   |       ._Header.js
+                |   |       
+                |   +---Header2
+                |   |       ._Header2.js
+                |   |       
+                |   +---header3
+                |   |       ._Header3.js
+                |   |       
+                |   +---hero
+                |   |       ._hero.js
+                |   |       
+                |   +---hero2
+                |   |       ._hero2.js
+                |   |       
+                |   +---hero3
+                |   |       ._hero3.js
+                |   |       
+                |   +---MobileMenu
+                |   |       ._MobileMenu.js
+                |   |       
+                |   +---ModalVideo
+                |   |       ._index.js
+                |   |       
+                |   +---pagetitle
+                |   |       ._PageTitle.js
+                |   |       
+                |   +---PartnerSection
+                |   |       ._index.js
+                |   |       
+                |   +---PolicySection
+                |   |       ._PolicySection.js
+                |   |       
+                |   +---ProjectSection
+                |   |       ._ProjectSection.js
+                |   |       
+                |   +---scrollbar
+                |   |       ._scrollbar.js
+                |   |       ._style.css
+                |   |       
+                |   +---ServiceSection
+                |   |       ._ServiceSection.js
+                |   |       
+                |   +---software-company-components
+                |   |   |   ._about
+                |   |   |   ._BlogSection
+                |   |   |   ._ContactFrom
+                |   |   |   ._ContactSection
+                |   |   |   ._FaqSection
+                |   |   |   ._FeaturePartners
+                |   |   |   ._Footer
+                |   |   |   ._ProcessTechnology
+                |   |   |   ._ServiceSection
+                |   |   |   ._TechnologySection
+                |   |   |   ._Testimonial
+                |   |   |   
+                |   |   +---about
+                |   |   |       ._about.js
+                |   |   |       
+                |   |   +---BlogSection
+                |   |   |       ._BlogSection.js
+                |   |   |       
+                |   |   +---ContactFrom
+                |   |   |       ._ContactForm.js
+                |   |   |       
+                |   |   +---ContactSection
+                |   |   |       ._index.js
+                |   |   |       
+                |   |   +---FaqSection
+                |   |   |       ._FaqSection.js
+                |   |   |       
+                |   |   +---FeaturePartners
+                |   |   |       ._index.js
+                |   |   |       
+                |   |   +---Footer
+                |   |   |       ._Footer.js
+                |   |   |       
+                |   |   +---ProcessTechnology
+                |   |   |       ._ProcessTechnology.js
+                |   |   |       
+                |   |   +---ServiceSection
+                |   |   |       ._ServiceSection.js
+                |   |   |       
+                |   |   +---TechnologySection
+                |   |   |       ._TechnologySection.js
+                |   |   |       
+                |   |   \---Testimonial
+                |   |           ._Testimonial.js
+                |   |           
+                |   +---TeamSection
+                |   |       ._TeamSection.js
+                |   |       
+                |   \---Testimonial
+                |           ._Testimonial.js
+                |           
+                +---css
+                |       ._animate.css
+                |       ._custom-animation.css
+                |       ._flaticon.css
+                |       ._fontawesome.css
+                |       ._themify-icons.css
+                |       
+                +---fonts
+                |       ._Axiforma-Bold.ttf
+                |       ._Axiforma-Medium.ttf
+                |       ._Axiforma-Regular.ttf
+                |       ._Axiforma-SemiBold.ttf
+                |       ._fa-brands-400.ttf
+                |       ._fa-light-300.ttf
+                |       ._fa-regular-400.ttf
+                |       ._fa-solid-900.ttf
+                |       ._license.txt
+                |       ._slick.eot
+                |       ._slick.svg
+                |       ._slick.ttf
+                |       ._slick.woff
+                |       ._themify.eot
+                |       ._themify.svg
+                |       ._themify.ttf
+                |       ._themify.woff
+                |       
+                +---images
+                |   |   ._.DS_Store
+                |   |   ._about
+                |   |   ._avatar
+                |   |   ._backgrounds
+                |   |   ._blog
+                |   |   ._case
+                |   |   ._clients
+                |   |   ._flag
+                |   |   ._hero
+                |   |   ._icons
+                |   |   ._itflow_page_thumbnail.webp
+                |   |   ._itflow_page_thumbnail_2.webp
+                |   |   ._portfolio
+                |   |   ._services
+                |   |   ._shapes
+                |   |   ._site_logo
+                |   |   ._team
+                |   |   
+                |   +---about
+                |   |       ._about_image_1.webp
+                |   |       ._about_image_10.webp
+                |   |       ._about_image_11.webp
+                |   |       ._about_image_2.webp
+                |   |       ._about_image_3.webp
+                |   |       ._about_image_4.webp
+                |   |       ._about_image_5.webp
+                |   |       ._about_image_6.webp
+                |   |       ._about_image_7.webp
+                |   |       ._about_image_8.webp
+                |   |       ._about_image_9.webp
+                |   |       
+                |   +---avatar
+                |   |       ._.DS_Store
+                |   |       ._avatar_1.webp
+                |   |       ._avatar_10.webp
+                |   |       ._avatar_11.webp
+                |   |       ._avatar_2.webp
+                |   |       ._avatar_3.webp
+                |   |       ._avatar_4.webp
+                |   |       ._avatar_5.webp
+                |   |       ._avatar_6.webp
+                |   |       ._avatar_7.webp
+                |   |       ._avatar_8.webp
+                |   |       ._avatar_9.webp
+                |   |       
+                |   +---backgrounds
+                |   |       ._bg_image_1.webp
+                |   |       ._bg_image_2.webp
+                |   |       ._bg_image_3.webp
+                |   |       ._bg_image_4.webp
+                |   |       ._bg_image_5.webp
+                |   |       
+                |   +---blog
+                |   |       ._blog_post_image_1.webp
+                |   |       ._blog_post_image_10.webp
+                |   |       ._blog_post_image_11.webp
+                |   |       ._blog_post_image_12.webp
+                |   |       ._blog_post_image_13.webp
+                |   |       ._blog_post_image_14.webp
+                |   |       ._blog_post_image_15.webp
+                |   |       ._blog_post_image_16.webp
+                |   |       ._blog_post_image_2.webp
+                |   |       ._blog_post_image_3.webp
+                |   |       ._blog_post_image_4.webp
+                |   |       ._blog_post_image_5.webp
+                |   |       ._blog_post_image_6.webp
+                |   |       ._blog_post_image_7.webp
+                |   |       ._blog_post_image_8.webp
+                |   |       ._blog_post_image_9.webp
+                |   |       
+                |   +---case
+                |   |       ._case_image_1.webp
+                |   |       ._case_image_2.webp
+                |   |       ._case_image_3.webp
+                |   |       ._case_image_4.webp
+                |   |       ._icon_angular.svg
+                |   |       ._icon_elephent.svg
+                |   |       ._icon_netcore.svg
+                |   |       ._icon_python.svg
+                |   |       ._vuejs.svg
+                |   |       
+                |   +---clients
+                |   |       ._client_logo_1.webp
+                |   |       ._client_logo_10.webp
+                |   |       ._client_logo_2.webp
+                |   |       ._client_logo_3.webp
+                |   |       ._client_logo_4.webp
+                |   |       ._client_logo_5.webp
+                |   |       ._client_logo_6.webp
+                |   |       ._client_logo_7.webp
+                |   |       ._client_logo_8.webp
+                |   |       ._client_logo_9.webp
+                |   |       
+                |   +---flag
+                |   |       ._tinified.zip
+                |   |       ._ukraine_flag.webp
+                |   |       
+                |   +---hero
+                |   |       ._business_consulting_hero_image_1.webp
+                |   |       ._business_consulting_hero_image_2.webp
+                |   |       ._business_consulting_hero_section_bg.jpg
+                |   |       ._circle_engine_1.webp
+                |   |       ._circle_engine_2.webp
+                |   |       ._circle_engine_3.webp
+                |   |       ._circle_engine_4.png
+                |   |       ._circle_engine_4.webp
+                |   |       ._it_solution_hero_image_1.webp
+                |   |       ._it_solution_hero_image_2.webp
+                |   |       ._logo_google.svg
+                |   |       ._shape_image_1.webp
+                |   |       ._shape_image_2.webp
+                |   |       ._shape_image_3.webp
+                |   |       ._shape_image_4.webp
+                |   |       
+                |   +---icons
+                |   |       ._best_offer.svg.svg
+                |   |       ._icon_analisis_2.svg
+                |   |       ._icon_analysis.svg
+                |   |       ._icon_bookmark.svg
+                |   |       ._icon_box.svg
+                |   |       ._icon_bug.svg
+                |   |       ._icon_building.svg
+                |   |       ._icon_bulb.svg
+                |   |       ._icon_bulb_2.svg
+                |   |       ._icon_c.svg
+                |   |       ._icon_calendar.svg
+                |   |       ._icon_calendar_2.svg
+                |   |       ._icon_calling.svg
+                |   |       ._icon_calling_2.svg
+                |   |       ._icon_chart.svg
+                |   |       ._icon_chart_2.svg
+                |   |       ._icon_chat.svg
+                |   |       ._icon_check.svg
+                |   |       ._icon_check_2.svg
+                |   |       ._icon_check_3.svg
+                |   |       ._icon_clock.svg
+                |   |       ._icon_code.svg
+                |   |       ._icon_c_plus.svg
+                |   |       ._icon_dart_board.svg
+                |   |       ._icon_dart_board_2.svg
+                |   |       ._icon_doc.svg
+                |   |       ._icon_dollar.svg
+                |   |       ._icon_dollar_2.svg
+                |   |       ._icon_eye.svg
+                |   |       ._icon_facebook.svg
+                |   |       ._icon_g2.svg
+                |   |       ._icon_g318.svg
+                |   |       ._icon_global.svg
+                |   |       ._icon_hand_shake.svg
+                |   |       ._icon_head.svg
+                |   |       ._icon_headphone.svg
+                |   |       ._icon_headphone_2.svg
+                |   |       ._icon_instagram.svg
+                |   |       ._icon_java.svg
+                |   |       ._icon_javascript.svg
+                |   |       ._icon_laravel.svg
+                |   |       ._icon_layer.svg
+                |   |       ._icon_leaf.svg
+                |   |       ._icon_like.svg
+                |   |       ._icon_link.svg
+                |   |       ._icon_linkedin.svg
+                |   |       ._icon_mail.svg
+                |   |       ._icon_mail_2.svg
+                |   |       ._icon_mail_3.svg
+                |   |       ._icon_map_mark.svg
+                |   |       ._icon_map_mark_2.svg
+                |   |       ._icon_meeting.svg
+                |   |       ._icon_microscope.svg
+                |   |       ._icon_monitor.svg
+                |   |       ._icon_monitor_2.svg
+                |   |       ._icon_pen.svg
+                |   |       ._icon_phone.svg
+                |   |       ._icon_php.svg
+                |   |       ._icon_process.svg
+                |   |       ._icon_programming.svg
+                |   |       ._icon_programming_tree.svg
+                |   |       ._icon_python.svg
+                |   |       ._icon_quote.svg
+                |   |       ._icon_quote_2.svg
+                |   |       ._icon_react_js.svg
+                |   |       ._icon_receipt_add.svg
+                |   |       ._icon_ruby.svg
+                |   |       ._icon_search.svg
+                |   |       ._icon_speed_miter.svg
+                |   |       ._icon_stars_trustpilot.svg
+                |   |       ._icon_swift.svg
+                |   |       ._icon_tag.svg
+                |   |       ._icon_tag_2.svg
+                |   |       ._icon_target.svg
+                |   |       ._icon_twitter_x.svg
+                |   |       ._icon_typescript.svg
+                |   |       ._icon_user.svg
+                |   |       ._icon_users.svg
+                |   |       ._icon_user_2.svg
+                |   |       ._icon_user_3.svg
+                |   |       ._icon_user_check.svg
+                |   |       ._icon_user_rating.svg
+                |   |       ._icon_wallet.svg
+                |   |       ._icon_wifi.svg
+                |   |       
+                |   +---portfolio
+                |   |       ._portfolio_details_image_1.webp
+                |   |       ._portfolio_item_image_1.webp
+                |   |       ._portfolio_item_image_10.webp
+                |   |       ._portfolio_item_image_11.webp
+                |   |       ._portfolio_item_image_2.webp
+                |   |       ._portfolio_item_image_3.webp
+                |   |       ._portfolio_item_image_4.webp
+                |   |       ._portfolio_item_image_5.webp
+                |   |       ._portfolio_item_image_6.webp
+                |   |       ._portfolio_item_image_7.webp
+                |   |       ._portfolio_item_image_8.webp
+                |   |       ._portfolio_item_image_9.webp
+                |   |       
+                |   +---services
+                |   |       ._service_details_image_1.webp
+                |   |       ._service_details_image_2.webp
+                |   |       ._service_details_image_3.webp
+                |   |       ._service_details_image_4.webp
+                |   |       ._service_details_image_5.webp
+                |   |       ._service_image_1.webp
+                |   |       ._service_image_2.webp
+                |   |       ._service_image_3.webp
+                |   |       ._service_image_4.webp
+                |   |       ._service_image_5.webp
+                |   |       ._service_image_6.webp
+                |   |       ._service_image_7.webp
+                |   |       ._service_image_8.webp
+                |   |       ._shape_line_5.png
+                |   |       ._shape_line_6.png
+                |   |       
+                |   +---shapes
+                |   |       ._bg_pattern_1.svg
+                |   |       ._bg_pattern_2.svg
+                |   |       ._bg_pattern_3.svg
+                |   |       ._bg_pattern_4.svg
+                |   |       ._it_solution_hero_bg_1.svg
+                |   |       ._shape_angle_1.webp
+                |   |       ._shape_angle_2.webp
+                |   |       ._shape_angle_3.webp
+                |   |       ._shape_angle_4.webp
+                |   |       ._shape_arrow_left.svg
+                |   |       ._shape_arrow_right.svg
+                |   |       ._shape_bg_1.webp
+                |   |       ._shape_line.webp
+                |   |       ._shape_line_2.png
+                |   |       ._shape_line_2.svg
+                |   |       ._shape_line_3.png
+                |   |       ._shape_line_3.svg
+                |   |       ._shape_line_4.png
+                |   |       ._shape_line_4.svg
+                |   |       ._shape_line_5.png
+                |   |       ._shape_line_5.svg
+                |   |       ._shape_line_6.png
+                |   |       ._shape_line_6.svg
+                |   |       ._shape_line_7.png
+                |   |       ._shape_line_7.svg
+                |   |       ._shape_polygon.webp
+                |   |       ._shape_space_1.svg
+                |   |       ._shape_space_2.svg
+                |   |       ._shape_space_3.svg
+                |   |       ._shape_space_4.svg
+                |   |       ._shape_space_5.svg
+                |   |       ._shape_space_6.svg
+                |   |       ._shape_title_under_line.svg
+                |   |       
+                |   +---site_logo
+                |   |       ._favourite_icon.svg
+                |   |       ._favourite_icon_2.svg
+                |   |       ._site_logo.svg
+                |   |       ._site_logo_2.svg
+                |   |       ._site_logo_3.svg
+                |   |       
+                |   \---team
+                |           ._team_cartoon_image.webp
+                |           ._team_map.webp
+                |           ._team_member_image_1.webp
+                |           ._team_member_image_2.webp
+                |           ._team_member_image_3.webp
+                |           ._team_member_image_4.webp
+                |           ._team_member_image_5.webp
+                |           
+                +---main-component
+                |   |   ._AboutUsPage
+                |   |   ._App
+                |   |   ._BlogDetails
+                |   |   ._BlogPage
+                |   |   ._ContactPage
+                |   |   ._HomePage
+                |   |   ._HomePage2
+                |   |   ._HomePage3
+                |   |   ._PortfolioPage
+                |   |   ._PortfolioSinglePage
+                |   |   ._PricingPage
+                |   |   ._router
+                |   |   ._ServicePage
+                |   |   ._ServiceSinglePage
+                |   |   ._TeamPage
+                |   |   ._TeamSinglePage
+                |   |   
+                |   +---AboutUsPage
+                |   |       ._AboutUsPage.js
+                |   |       ._Policy.js
+                |   |       ._WhyUs.js
+                |   |       
+                |   +---App
+                |   |       ._App.js
+                |   |       
+                |   +---BlogDetails
+                |   |       ._BlogDetails.js
+                |   |       
+                |   +---BlogPage
+                |   |       ._BlogPage.js
+                |   |       
+                |   +---ContactPage
+                |   |       ._ContactPage.js
+                |   |       
+                |   +---HomePage
+                |   |       ._HomePage.js
+                |   |       
+                |   +---HomePage2
+                |   |       ._HomePage2.js
+                |   |       
+                |   +---HomePage3
+                |   |       ._HomePage3.js
+                |   |       
+                |   +---PortfolioPage
+                |   |       ._PortfolioPage.js
+                |   |       
+                |   +---PortfolioSinglePage
+                |   |       ._PortfolioSinglePage.js
+                |   |       
+                |   +---PricingPage
+                |   |       ._Policy.js
+                |   |       ._PricingPage.js
+                |   |       
+                |   +---router
+                |   |       ._index.js
+                |   |       
+                |   +---ServicePage
+                |   |       ._ServicePage.js
+                |   |       
+                |   +---ServiceSinglePage
+                |   |       ._ServiceSinglePage.js
+                |   |       
+                |   +---TeamPage
+                |   |       ._TeamPage.js
+                |   |       
+                |   \---TeamSinglePage
+                |           ._TeamSinglePage.js
+                |           
+                \---sass
+                    |   ._components
+                    |   ._elements
+                    |   ._style.scss
+                    |   ._template-parts
+                    |   ._templates
+                    |   .__fonts.scss
+                    |   .__reset.scss
+                    |   .__responsive.scss
+                    |   .__variable.scss
+                    |   
+                    +---components
+                    |       .__blog.scss
+                    |       .__calltoaction.scss
+                    |       .__case.scss
+                    |       .__clientlogo.scss
+                    |       .__hero.scss
+                    |       .__policy.scss
+                    |       .__portfolio.scss
+                    |       .__review.scss
+                    |       .__service.scss
+                    |       .__team.scss
+                    |       
+                    +---elements
+                    |       .__accordion.scss
+                    |       .__animation.scss
+                    |       .__authorbox.scss
+                    |       .__backtotop.scss
+                    |       .__button.scss
+                    |       .__carousel.scss
+                    |       .__form.scss
+                    |       .__funfact.scss
+                    |       .__iconblock.scss
+                    |       .__iconbox.scss
+                    |       .__list.scss
+                    |       .__pagination.scss
+                    |       .__rating.scss
+                    |       .__social.scss
+                    |       .__space.scss
+                    |       .__tab.scss
+                    |       .__typography.scss
+                    |       .__video.scss
+                    |       
+                    +---template-parts
+                    |       .__footer.scss
+                    |       .__header.scss
+                    |       .__pagebanner.scss
+                    |       .__sidebar.scss
+                    |       
+                    \---templates
+                            .__about.scss
+                            .__contact.scss
+                            .__details.scss
+                            .__home.scss
+                            .__pricing.scss
+                            
